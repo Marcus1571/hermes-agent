@@ -25,7 +25,7 @@ class TestResizeObserver {
   }
 
   fire() {
-    const target = document.body
+    const target = window.document.body
     this.callback(
       [
         {
